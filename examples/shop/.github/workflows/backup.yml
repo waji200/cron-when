@@ -1,0 +1,10 @@
+name: Backup
+on:
+  schedule:
+    - cron: "0 */5 * * *" # every five hours
+  workflow_dispatch:
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo backup

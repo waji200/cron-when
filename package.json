@@ -1,0 +1,45 @@
+{
+  "name": "cron-when",
+  "version": "0.1.0",
+  "description": "When do your cron jobs really run? Finds every schedule in a repo and shows the next runs in your time zone.",
+  "type": "module",
+  "bin": {
+    "cron-when": "src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "cron",
+    "vercel-cron",
+    "github-actions",
+    "pg_cron",
+    "timezone",
+    "cli"
+  ],
+  "author": "Wajahat Baig (https://github.com/waji200)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waji200/cron-when.git"
+  },
+  "bugs": "https://github.com/waji200/cron-when/issues",
+  "homepage": "https://github.com/waji200/cron-when#readme",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
